@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+body {
+  background-color: #f2f4f8;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+header {
+  background-color: #2b427f;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* CONTAINER */
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* FORM */
+.formSearch {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+input {
+  padding: 10px;
+  width: 220px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #2b427f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #1f2f5f;
+}
+
+button.clear {
+  background-color: #999;
+}
+
+button.clear:hover {
+  background-color: #777;
+}
+
+/* INFO CEP */
+.infoCep {
+  background-color: white;
+  padding: 20px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.infoCep p {
+  margin-bottom: 10px;
+}
+
+/* ERRO */
+#mensagemErro {
+  color: red;
+  font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+  background-color: #2b427f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 500px) {
+  .formSearch {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  input,
+  button {
+    width: 100%;
+  }
+}
